@@ -1,10 +1,10 @@
 # Studieteknik
 ### [Se målpind](https://github.com/tsgavalo/Studieteknik/wiki/M%C3%A5lpind)
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
-* Italics and Bold
-* Headers
-* Links
-* Images
-* Blockquotes
-* Lists
-* Paragraphs
+* [Italics and Bold](https://github.com/tsgavalo/Studieteknik/wiki/Italics-and-Bold)
+* [Headers](https://github.com/tsgavalo/Studieteknik/wiki/Headers)
+* [Links](https://github.com/tsgavalo/Studieteknik/wiki/Links)
+* [Images](https://github.com/tsgavalo/Studieteknik/wiki/Images)
+* [Blockquotes](https://github.com/tsgavalo/Studieteknik/wiki/Blockquotes)
+* [Lists](https://github.com/tsgavalo/Studieteknik/wiki/Lists)
+* [Paragraphs](https://github.com/tsgavalo/Studieteknik/wiki/Paragraphs)
